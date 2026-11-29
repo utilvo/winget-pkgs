@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>utilvo-edge-shield</id>
+    <version>2.4.0</version>
+    <packageSourceUrl>https://github.com/utilvo/winget-pkgs/tree/chocolatey/utilvo-edge-shield</packageSourceUrl>
+    <owners>utilvo</owners>
+    <title>Utilvo Edge Shield</title>
+    <authors>Utilvo</authors>
+    <projectUrl>https://utilvo.com/edge-shield</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/utilvo/winget-pkgs@chocolatey/utilvo-edge-shield/icon-256.png</iconUrl>
+    <copyright>Copyright (c) 2026 Utilvo</copyright>
+    <licenseUrl>https://utilvo.com/terms</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://utilvo.com/privacy</docsUrl>
+    <bugTrackerUrl>https://utilvo.com/contact</bugTrackerUrl>
+    <tags>utilvo-edge-shield security firewall ssh nginx linux sysadmin devops bot-protection admin</tags>
+    <summary>Real-time SSH server bot monitor, Reverse-DNS crawler verifier, and one-click Linux firewall GUI for Windows.</summary>
+    <description><![CDATA[## Utilvo Edge Shield
+
+**Utilvo Edge Shield** is a native Windows 10/11 (`x64`) desktop and system-tray security console built for Linux VPS administrators, DevOps engineers, and self-hosted infrastructure operators.
+
+### Key Capabilities
+
+- **Direct Zero-Relay SSH Log Streaming:** Connects directly from your Windows workstation to your Linux server over encrypted SSH with zero third-party cloud relays or external log ingestion.
+- **Automatic Multi-Server & Vhost Log Discovery:** Automatically locates active access and error logs across **Nginx**, **Apache**, **Caddy**, and **OpenLiteSpeed** virtual hosts, extracting real visitor IPs behind Cloudflare (`CF-Connecting-IP` / `X-Forwarded-For`).
+- **Cryptographic Reverse-DNS (FCrDNS) Crawler Verification:** Verifies legitimate search engine crawlers (`Googlebot`, `Bingbot`, `Applebot`, `DuckDuckBot`) via forward-confirmed reverse DNS (`PTR` -> `A/AAAA`) to expose spoofed `User-Agent` scrapers immediately.
+- **One-Click Native Linux Firewall Enforcement:** Blocks abusive IPs, CIDR ranges, and scraper ASNs directly through **UFW**, **firewalld**, **nftables**, or **iptables** with full rule inspection and instant rollback.
+- **Strict Local Credential Sovereignty:** SSH keys and connection profiles remain encrypted locally on your Windows machine (`Zero Telemetry`).
+
+### System Requirements
+
+- **OS:** Windows 10 (1809+) or Windows 11 (`x64`)
+- **Target Servers:** Any Linux server reachable via SSH (`Ubuntu`, `Debian`, `RHEL`, `AlmaLinux`, `Rocky Linux`, `Arch`, `Alpine`)
+]]></description>
+    <releaseNotes>https://utilvo.com/edge-shield</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

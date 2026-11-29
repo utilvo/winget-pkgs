@@ -1,0 +1,19 @@
+VERIFICATION
+
+Verification is intended to assist the Chocolatey moderators and community
+in verifying that this package's contents are trustworthy.
+
+1. Official Publisher & Distribution URL:
+   This package is published and maintained directly by the upstream vendor Utilvo (https://utilvo.com).
+   Official product page: https://utilvo.com/edge-shield
+   Official installer URL: https://utilvo.com/downloads/Utilvo-Edge-Shield-Setup-2.4.0.exe
+
+2. Checksum Verification:
+   - Algorithm: SHA256
+   - Checksum64: B89DEFEC31E4AFFB8E708ABDD1CBE485734C448425D7B9D80F6B96C702FBD9EC
+   - Cross-reference: Identical binary and SHA-256 verified in Official Microsoft WinGet PR #491918
+     (https://github.com/microsoft/winget-pkgs/pull/491918) and official PAD 4.0 XML manifest
+     (https://utilvo.com/downloads/utilvo-edge-shield-pad.xml).
+
+3. License:
+   Freeware — https://utilvo.com/terms
