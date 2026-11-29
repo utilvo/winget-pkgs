@@ -12,7 +12,16 @@ $packageArgs = @{
 
 if ($key.Count -eq 1) {
   $key | ForEach-Object {
-    $packageArgs['file'] = "$($_.UninstallString.Trim('"'))"
+    $uninstallString = "$($_.UninstallString)"
+    if ($uninstallString -match '^"([^"]+)"\s*(.*)$') {
+      $packageArgs['file'] = $Matches[1]
+      $extraArgs = $Matches[2].Trim()
+      if ($extraArgs) {
+        $packageArgs['silentArgs'] = "$extraArgs /S"
+      }
+    } else {
+      $packageArgs['file'] = $uninstallString.Trim('"')
+    }
     Uninstall-ChocolateyPackage @packageArgs
   }
 } elseif ($key.Count -eq 0) {

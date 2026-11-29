@@ -2,7 +2,6 @@ $ErrorActionPreference = 'Stop'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  unzipLocation  = "$(Split-Path -Parent $MyInvocation.MyCommand.Definition)"
   fileType       = 'EXE'
   url64bit       = 'https://utilvo.com/downloads/Utilvo-Edge-Shield-Setup-2.4.0.exe'
   softwareName   = 'Utilvo Edge Shield*'
